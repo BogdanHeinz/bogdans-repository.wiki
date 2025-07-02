@@ -25,6 +25,6 @@ Welcome to the bogdans-repository wiki!
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&">
-         <img src="https://img.youtube.com/vi/fl6FSlFhaSg&ab/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/fl6FSlFhaSg/0.jpg" style="width:100%;">
       </a>
 </div>
