@@ -22,3 +22,9 @@ This is a text which will allow me to understand what markdown language is about
 Welcome to the bogdans-repository wiki!
 
 [heinz.bogdan1@gmail.com](mailto:heinz.bogdan1@gmail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&">
+         <img src="https://img.youtube.com/vi/fl6FSlFhaSg&ab/0.jpg" style="width:100%;">
+      </a>
+</div>
